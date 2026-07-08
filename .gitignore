@@ -1,0 +1,11 @@
+# Ignore .env files anywhere in the repo
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Or explicitly per folder (optional, but clearer)
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
